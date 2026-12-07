@@ -1,0 +1,5 @@
+Group Anagrams - LeetCode #49 | Asked at Amazon | Day 2
+
+Sort each word, and anagrams share the same key: eat, tea, ate all become aet. Put them in a hash map and you group everything in one pass. Save this for your interview prep and send it to your DSA buddy. Next up: Top K Frequent Elements.
+
+#dsa #leetcode #leetcode49 #codinginterview #groupanagrams

@@ -1,0 +1,55 @@
+body{
+    background-color: antiquewhite;
+}
+
+#container{
+    font-family:cursive;
+    font-size: 2rem;
+    text-align: center;
+    padding: 5% 0%;
+}  
+
+h1{
+    color: hsl(30, 100%, 52%);
+}
+
+input{
+    max-width: 100px;
+    width: fit-content;
+    height: fit-content;
+    text-align: center;
+    font-size: xx-large;
+    color: hsla(30, 100%, 50%, 0.775);
+}
+
+#labelForInputNumOfDice{
+    color: hsl(30, 100%, 52%);
+}
+
+
+button{
+    width: 8rem;
+    height: 4rem;
+    font-size: 1.8rem;
+    font-weight: 501;
+    -webkit-text-stroke: 0%;
+    color:hsla(30, 100%, 50%, 0.858);
+    border:none;
+    border-radius: 50px;
+    background-color: hsla(25, 72%,75%, 0.848);
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: hsla(25, 72%, 70%, 0.848);
+}
+button:active{
+    background-color: hsla(25, 72%, 85%, 0.848);
+    color: hsla(30, 100%, 70%, 0.858);
+}
+
+#resultDiceimages{
+    width: fit-content;
+    max-width:90%;
+    align-items: center;
+}   
